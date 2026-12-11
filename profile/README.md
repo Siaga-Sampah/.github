@@ -32,4 +32,4 @@ Siaga Sampah replaces informal coordination and manual paper ledgers with struct
 | Repository | Description | Link |
 | :--- | :--- | :--- |
 | **`siaga-sampah-service`** | Backend service & API | [github.com/Siaga-Sampah/siaga-sampah-service](https://github.com/Siaga-Sampah/siaga-sampah-service) |
-| **`siaga-sampah-mobile`** | Mobile applications for Android & iOS (Flutter modular monorepo) | [github.com/Siaga-Sampah/siaga-sampah-mobile](https://github.com/Siaga-Sampah/siaga-sampah-mobile) |
+| **`siaga-sampah-mobile`** | Mobile applications for Android & iOS | [github.com/Siaga-Sampah/siaga-sampah-mobile](https://github.com/Siaga-Sampah/siaga-sampah-mobile) |
